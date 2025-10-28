@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "jinni"
+name = "iflow-mcp_jinni"
 version = "0.3.0"
 description = "A tool to help LLMs efficiently read and understand project context."
 readme = "README.md"
@@ -46,6 +46,5 @@ dev = [
 ]
 
 
-# Optional: Configure hatchling if needed (e.g., include/exclude files)
-# [tool.hatch.build.targets.sdist]
-# include = ["/jinni", "/tests"] # Example
+[tool.hatch.build.targets.wheel]
+packages = ["jinni"]
